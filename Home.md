@@ -1,7 +1,7 @@
 use this inbetween
-@Listener
-public void kill (Death death){
-    if (death.getCause().first(Player.class).isPresent()){
-        
-    }
-}
+<p>@Listener</P>
+<p>public void kill (Death death){</p>
+<p>    if (death.getCause().first(Player.class).isPresent()){</p>
+<p></p>        
+<p>    }</p>
+<p>}</p>
